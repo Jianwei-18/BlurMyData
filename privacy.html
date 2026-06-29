@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BlurMyData Privacy Policy</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page">
+      <article class="document">
+        <p class="eyebrow">Effective date: June 29, 2026</p>
+        <h1>BlurMyData Privacy Policy</h1>
+
+        <p>
+          BlurMyData is a Chrome extension that helps users hide sensitive information in browser
+          pages before demos, screenshots, recordings, and browser-tab sharing.
+        </p>
+
+        <p>
+          BlurMyData V1 processes browser-page content locally in your browser. It does not require
+          an account, does not upload page content to a server, and does not include analytics or
+          tracking.
+        </p>
+
+        <p>
+          If you use a paid Pro license, BlurMyData may contact the BlurMyData License API to
+          activate, refresh, or deactivate the license. License API requests are used only for
+          license status and do not include browser-page content, screenshots, detected values, or
+          extension settings.
+        </p>
+
+        <h2>Information The Extension Processes</h2>
+        <p>
+          When you use BlurMyData on a supported browser page, the extension may inspect visible and
+          accessible page text, supported form fields, and contenteditable text in order to detect
+          patterns such as email addresses, phone numbers, credit-card-like numbers, IP addresses,
+          JWT-like tokens, API-key-like tokens, bearer tokens, and password-like assignments.
+        </p>
+        <p>This processing happens locally in your browser.</p>
+        <p>
+          When you use Select Area, BlurMyData uses your dragged browser-page rectangle locally to
+          place a manual redaction overlay. The selected area coordinates and page content are not
+          uploaded to a BlurMyData server.
+        </p>
+
+        <h2>Information The Extension Stores</h2>
+        <p>
+          BlurMyData stores extension preferences locally using Chrome extension storage. These
+          preferences may include enabled detection categories, redaction type, blur strength, pixel
+          size, replacement text, and Browser Sharing Mode debounce settings.
+        </p>
+        <p>
+          BlurMyData does not create a user account and does not store settings on a BlurMyData
+          server.
+        </p>
+        <p>
+          If you activate a Pro license, BlurMyData stores license entitlement state locally,
+          including a masked license key, entitlement status, signed entitlement token, activation
+          identifier, and a generated anonymous device identifier. The device identifier is
+          generated for license activation and is not a hardware serial number, operating-system
+          username, real name, or browser history.
+        </p>
+
+        <h2>Pro License Activation</h2>
+        <p>
+          When you activate, refresh, or deactivate a Pro license, BlurMyData may send the following
+          to the BlurMyData License API:
+        </p>
+        <ul>
+          <li>License key during activation.</li>
+          <li>Generated anonymous device identifier.</li>
+          <li>Extension version.</li>
+          <li>Activation identifier and signed entitlement token during refresh or deactivation.</li>
+        </ul>
+        <p>
+          The License API may store backend license metadata such as hashed license and device
+          identifiers, masked license display, provider activation and order identifiers, license
+          status, and timestamps. This is used to prevent casual license sharing, support refunds or
+          revoked licenses, and keep local entitlement state in sync.
+        </p>
+        <p>
+          The License API does not receive browser-page content, screenshots, detected sensitive
+          values, manual selection coordinates, or extension settings.
+        </p>
+
+        <h2>Screenshots</h2>
+        <p>
+          If you use Screenshot Mode, BlurMyData asks Chrome to capture the visible browser tab after
+          redactions are applied. The screenshot is returned to the extension as a PNG data URL and
+          downloaded locally by your browser.
+        </p>
+        <p>
+          Screenshot Mode captures the visible browser tab area only. It does not capture or protect
+          the full desktop, other apps, browser chrome, other tabs, or non-visible page content.
+        </p>
+
+        <h2>No Uploads, Tracking, Or Sale Of Data</h2>
+        <p>BlurMyData V1 does not:</p>
+        <ul>
+          <li>Upload page content, screenshots, detected values, manual selection coordinates, or settings to a BlurMyData server.</li>
+          <li>Use analytics or tracking SDKs.</li>
+          <li>Sell personal information.</li>
+          <li>Share personal information with advertisers.</li>
+          <li>Require account creation or sign-in.</li>
+        </ul>
+
+        <h2>Chrome Permissions</h2>
+        <p>
+          BlurMyData requests Chrome permissions so it can run on the active tab when you use it,
+          inject its content script, store local settings, read active tab metadata, and capture the
+          visible tab for local screenshot export. The current permissions are activeTab, scripting,
+          storage, and tabs.
+        </p>
+
+        <h2>Limitations</h2>
+        <p>
+          BlurMyData protects browser-page content that the extension can access. It is not a
+          full-screen privacy system and does not protect desktop applications, operating-system
+          notifications, browser chrome, other tabs, canvas or video pixels, images, or restricted
+          browser pages.
+        </p>
+        <p>
+          Detection is based on local pattern matching. It may miss sensitive information or redact
+          content that is not sensitive. You should review pages before sharing, recording, or
+          publishing.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          BlurMyData is not directed to children and does not knowingly collect information from
+          children.
+        </p>
+
+        <h2>Changes To This Policy</h2>
+        <p>If this privacy policy changes, the updated policy will be published with a new effective date.</p>
+
+        <h2>Contact</h2>
+        <p>
+          For privacy questions, contact
+          <a href="mailto:blurmydata.support@gmail.com">blurmydata.support@gmail.com</a>.
+        </p>
+
+        <p><a href="index.html">Back to BlurMyData</a></p>
+      </article>
+    </main>
+  </body>
+</html>
